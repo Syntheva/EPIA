@@ -1,5 +1,5 @@
 ; The Maze - a simple raycaster demo for Syntheva EPIA NPUs
-;(C) Dmitry 'sciloaf' Solovyev aka MatrixS_Master, 2005
+;(C) Dmitry 'sciloaf' Solovyev aka MatrixS_Master, 2025
 ;License: MIT
 
 ; Viewport size - feel free to adjust to your liking

@@ -1,5 +1,5 @@
 ;llama2-compatible inference engine for Syntheva EPIA NPUs
-;(C) Dmitry 'sciloaf' Solovyev aka MatrixS_Master, 2005
+;(C) Dmitry 'sciloaf' Solovyev aka MatrixS_Master, 2025
 ;License: MIT
 ; Enjoy at your own risk. You've been warned!
 
